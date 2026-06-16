@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "mobile2",
+    "slug": "mobile2",
+    "version": "1.0.0",
+    "sdkVersion": "56.0.0",
+    "android": {
+      "newArchEnabled": false
+    },
+    "ios": {
+      "newArchEnabled": false
+    }
+  }
+}
